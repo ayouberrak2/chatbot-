@@ -1,0 +1,22 @@
+-r requirements.txt
+
+# Deep Learning
+torch
+accelerate
+safetensors
+
+# Fine-Tuning
+peft
+trl
+bitsandbytes
+
+# Evaluation
+evaluate
+sacrebleu
+rouge-score
+bert-score
+
+# Monitoring
+tensorboard
+psutil
+nvidia-ml-py
