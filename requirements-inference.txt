@@ -1,0 +1,5 @@
+vllm
+streamlit
+openai
+requests
+python-dotenv
