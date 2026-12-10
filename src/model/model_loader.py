@@ -17,12 +17,19 @@ def get_compute_dtype():
 
 
 def load_base_model(model_id):
-    tokenizer = AutoTokenizer.from_pretrained(model_id)
+
+    device = "cuda" if torch.cuda.is_available() else "cpu"
+
+    tokenizer = AutoTokenizer.from_pretrained(
+        model_id,
+        local_files_only=True
+    )
 
     model = AutoModelForCausalLM.from_pretrained(
         model_id,
         dtype=get_compute_dtype(),
-        device_map="auto"
+        device_map={"": device},
+        local_files_only=True
     )
 
     if tokenizer.pad_token is None:
@@ -31,7 +38,6 @@ def load_base_model(model_id):
     model.eval()
 
     return model, tokenizer
-
 
 def get_model_parameters(model):
     total = sum(
