@@ -14,5 +14,5 @@ venv/
 # Generated datasets
 /data/processed/
 
-# Original local checkpoint. Git stores the equivalent indexed shards.
-/outputs/base_model/model.safetensors
+# Download the upstream base model separately.
+/outputs/base_model/
