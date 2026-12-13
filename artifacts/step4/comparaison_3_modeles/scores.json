@@ -1,0 +1,38 @@
+{
+  "base": {
+    "samples": 8,
+    "bleu": 5.631845805204901,
+    "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "rouge1": 0.3702915363150545,
+    "rouge2": 0.11831475982672464,
+    "rougeL": 0.2339612506286523,
+    "bertscore_precision": 0.8090819120407104,
+    "bertscore_recall": 0.792030394077301,
+    "bertscore_f1": 0.8004019260406494,
+    "bertscore_signature": "distilbert-base-uncased_L5_no-idf_version=0.3.12(hug_trans=5.26.0)"
+  },
+  "lora": {
+    "samples": 8,
+    "bleu": 14.055074805719462,
+    "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "rouge1": 0.49306167328807393,
+    "rouge2": 0.23233758569991256,
+    "rougeL": 0.3492119685736746,
+    "bertscore_precision": 0.8644220232963562,
+    "bertscore_recall": 0.8423140048980713,
+    "bertscore_f1": 0.8530843257904053,
+    "bertscore_signature": "distilbert-base-uncased_L5_no-idf_version=0.3.12(hug_trans=5.26.0)"
+  },
+  "qlora": {
+    "samples": 8,
+    "bleu": 14.125076987709441,
+    "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "rouge1": 0.5042152774824641,
+    "rouge2": 0.24084501765877528,
+    "rougeL": 0.3583644112771365,
+    "bertscore_precision": 0.8747744560241699,
+    "bertscore_recall": 0.8500165939331055,
+    "bertscore_f1": 0.8620390892028809,
+    "bertscore_signature": "distilbert-base-uncased_L5_no-idf_version=0.3.12(hug_trans=5.26.0)"
+  }
+}
