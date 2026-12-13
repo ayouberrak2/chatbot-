@@ -23,7 +23,7 @@ def create_lora_config(rank=16,alpha=31,dropout=0.05):
             "down_proj"
         ],
 
-        bais = "none",
+        bias = "none",
         task_type = TaskType.CAUSAL_LM
     )
 
@@ -35,10 +35,10 @@ def apply_lora(model,config):
     return model
 
 
-def load_lora_model(base_model_path, adapter_path):
+def load_lora_model(base_model_path, adapter_path, *, dtype=None):
 
     model, tokenizer = load_base_model(
-        base_model_path
+        base_model_path, dtype=dtype
     )
 
     model = PeftModel.from_pretrained(
