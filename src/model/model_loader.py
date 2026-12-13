@@ -16,7 +16,7 @@ def get_compute_dtype():
     return torch.float32
 
 
-def load_base_model(model_id):
+def load_base_model(model_id, *, quantization_config=None, dtype=None):
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
 
@@ -25,11 +25,16 @@ def load_base_model(model_id):
         local_files_only=True
     )
 
+    model_options = {}
+    if quantization_config is not None:
+        model_options["quantization_config"] = quantization_config
+
     model = AutoModelForCausalLM.from_pretrained(
         model_id,
-        dtype=get_compute_dtype(),
+        dtype=dtype if dtype is not None else get_compute_dtype(),
         device_map={"": device},
-        local_files_only=True
+        local_files_only=True,
+        **model_options
     )
 
     if tokenizer.pad_token is None:
