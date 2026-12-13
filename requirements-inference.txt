@@ -1,5 +1,9 @@
 vllm
 streamlit
+pydeck
 openai
 requests
 python-dotenv
+fastapi
+uvicorn
+nvidia-ml-py
