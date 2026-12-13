@@ -1,0 +1,27 @@
+{
+  "train": {
+    "train_runtime": 6479.3444,
+    "train_samples_per_second": 16.589,
+    "train_steps_per_second": 1.037,
+    "total_flos": 2.3366182002598502e+17,
+    "train_loss": 0.520488172414757,
+    "epoch": 5.0
+  },
+  "validation": {
+    "eval_loss": 0.5743674039840698,
+    "eval_entropy": 0.4957925232925585,
+    "eval_mean_token_accuracy": 0.8107479010664281,
+    "eval_num_tokens": 17022635.0
+  },
+  "test": {
+    "test_loss": 0.5741350054740906,
+    "eval_entropy": 0.49694049180973143,
+    "eval_mean_token_accuracy": 0.8108459235656829,
+    "eval_num_tokens": 17022635.0
+  },
+  "peak_memory": {
+    "allocated_GiB": 3.371255397796631,
+    "reserved_GiB": 4.40234375
+  },
+  "best_checkpoint": "/workspace/chatbot-/outputs/qlora_full/checkpoint-4032"
+}
