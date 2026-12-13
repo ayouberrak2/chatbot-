@@ -1,0 +1,32 @@
+{
+  "requests": 2,
+  "concurrency": 1,
+  "warmup": 0,
+  "wall_seconds": 35.179383800015785,
+  "max_tokens": 8,
+  "latency_seconds": {
+    "p50": 9.037310100044124,
+    "p95": 26.1349721000297
+  },
+  "ttft_seconds": {
+    "p50": 2.923182399943471,
+    "p95": 19.11690580006689
+  },
+  "requests_per_second": 0.05685147901877413,
+  "output_tokens_per_second": 0.45481183215019305,
+  "idle_vram_mib": null,
+  "peak_vram_mib": null,
+  "gpu_index": null,
+  "measurements": [
+    {
+      "ttft_seconds": 19.11690580006689,
+      "latency_seconds": 26.1349721000297,
+      "tokens": 8
+    },
+    {
+      "ttft_seconds": 2.923182399943471,
+      "latency_seconds": 9.037310100044124,
+      "tokens": 8
+    }
+  ]
+}
