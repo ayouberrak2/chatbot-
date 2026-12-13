@@ -20,6 +20,10 @@ def generate_response(
         }
     ]
 
+    return generate_chat_response(model, tokenizer, messages, max_new_tokens)
+
+
+def generate_chat_response(model, tokenizer, messages, max_new_tokens=128):
     inputs = tokenizer.apply_chat_template(
         messages,
         tokenize=True,
